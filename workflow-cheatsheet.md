@@ -26,7 +26,7 @@
     * `git status` to see affected files
     * edit files, remove conflict markers "<<</===/>>>"
     * `git add .`
-    * `git commit -m "resolving conflict..."
+    * `git commit -m "resolving conflict..."`
 * then `git rebase --continue` to finish rebasing
 * locally `git push --force`
 
