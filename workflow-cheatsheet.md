@@ -22,6 +22,11 @@
 
 ## Get ready to merge into develop
 * rebase issue on top of develop (if develop diverged), locally `git rebase origin/develop`
-* fix conflicts if they exist then `git rebase --continue` to finish rebasing
+* fix conflicts if they exist:
+    * `git status` to see affected files
+    * edit files, remove conflict markers "<<</===/>>>"
+    * `git add .`
+    * `git commit -m "resolving conflict..."
+* then `git rebase --continue` to finish rebasing
 * locally `git push --force`
 
