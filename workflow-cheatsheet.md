@@ -7,13 +7,21 @@
 * locally `git push -u origin develop`
 * on github change default branch from "main" to "develop"
 
-## Creating new issue
+## Creating new issue (based on current develop branch)
 * on github create a new issue
-* locally `git checkout -b issue_name.dev_initials`
+* locally `git checkout -b issue_name.dev_initials origin/develop`
 
 ## Work on issue
 * locally make changes, `git add .`, `git commit -m "message"`, repeat
 
 ## Push issue to github
 * locally `git push -u origin issue_name.dev.initials`
+
+## Create a PR
+* on github create a PR, include "closes #x" where x corresponds to the issue number
+
+## Get ready to merge into develop
+* rebase issue on top of develop (if develop diverged), locally `git rebase origin/develop`
+* fix conflicts if they exist then `git rebase --continue` to finish rebasing
+* locally `git push --force`
 
