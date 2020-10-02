@@ -21,7 +21,9 @@
 * on github create a PR, include "closes #x" where x corresponds to the issue number
 
 ## Get ready to merge into develop
-* rebase issue on top of develop (if develop diverged), locally `git rebase origin/develop`
+* rebase issue on top of develop (if develop diverged):
+    * `git fetch`
+    * `git rebase origin/develop`
 * fix conflicts if they exist:
     * `git status` to see affected files
     * edit files, remove conflict markers "<<</===/>>>"
