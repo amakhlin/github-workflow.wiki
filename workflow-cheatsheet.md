@@ -29,6 +29,7 @@
     * edit files, remove conflict markers "<<</===/>>>"
     * `git add .`
     * `git commit -m "resolving conflict..."`
+    ** OR USE `git mergetool`
 * then `git rebase --continue` to finish rebasing
 * locally `git push --force`
 
